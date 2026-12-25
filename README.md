@@ -3,3 +3,5 @@
 Go/Python/TSあたりは読めます(他言語も読めないことはない)
 
 Wasm/Smolnet/Yggdrasil/エッジ/省メモリが好き
+
+彼女募集中
